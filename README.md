@@ -83,7 +83,6 @@ Mac 版は、自動検査で動作を確かめていますが、実際の Mac �
 - [AK Piano](https://github.com/r-akasako/ak-piano)：無料のピアノ音源
 - [AK Comp](https://github.com/r-akasako/ak-comp)：つまみを 1 つ回すだけの、無料のコンプレッサー
 - [AK Vocal FX](https://github.com/r-akasako/ak-vocal-fx)：歌の仕上げに要るものを 1 画面にまとめた、無料のボーカル用エフェクト
-- [AK Wide](https://github.com/r-akasako/ak-wide)：つまみを回すだけで音が左右に広がる、無料のエフェクト
 
 ## 権利について
 
