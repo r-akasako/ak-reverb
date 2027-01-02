@@ -92,5 +92,6 @@ AK Reverb は R.Akasako が制作した無料のソフトです。
 ロゴの文字は、書体 Outfit（Copyright 2021 The Outfit Project Authors、SIL Open Font License 1.1）をもとに作りました。
 
 このソフトは現状のまま提供します。使用したことで生じた損害について、制作者は責任を負いません。
+- [AK Pump](https://github.com/r-akasako/ak-pump)：曲のテンポに合わせて音量を動かし、ダンス曲のような「うねり」を付ける、無料のエフェクト
 
 VST は Steinberg Media Technologies GmbH の登録商標です。
