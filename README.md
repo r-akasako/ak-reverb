@@ -83,6 +83,7 @@ Mac 版は、自動検査で動作を確かめていますが、実際の Mac �
 - [AK Piano](https://github.com/r-akasako/ak-piano)：無料のピアノ音源
 - [AK Comp](https://github.com/r-akasako/ak-comp)：つまみを 1 つ回すだけの、無料のコンプレッサー
 - [AK Master](https://github.com/r-akasako/ak-master)：曲全体に入れるだけで、音を整えてちょうどいい音量にする、無料のマスタリング用エフェクト
+- [AK Crazy FX](https://github.com/r-akasako/ak-crazy-fx)：音をめちゃくちゃに変える飛び道具を 15 個集めた、無料のエフェクト集
 
 ## 権利について
 
