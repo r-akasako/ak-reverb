@@ -85,6 +85,7 @@ Mac 版は、自動検査で動作を確かめていますが、実際の Mac �
 - [AK Master](https://github.com/r-akasako/ak-master)：曲全体に入れるだけで、音を整えてちょうどいい音量にする、無料のマスタリング用エフェクト
 - [AK Crazy FX](https://github.com/r-akasako/ak-crazy-fx)：音をめちゃくちゃに変える飛び道具を 15 個集めた、無料のエフェクト集
 - [AK Pump](https://github.com/r-akasako/ak-pump)：曲のテンポに合わせて音量を動かし、ダンス曲のような「うねり」を付ける、無料のエフェクト
+- [AK Sound Position](https://github.com/r-akasako/ak-sound-position)：楽器が部屋のどこで鳴っているかを、絵を見ながら決める、無料のエフェクト
 
 ## 権利について
 
